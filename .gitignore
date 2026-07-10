@@ -15,3 +15,8 @@ out/
 *.pem
 npm-debug.log*
 .vercel
+
+# tool caches & local secrets
+.a5c/
+.dev.vars
+dev.vars

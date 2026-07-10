@@ -11,8 +11,8 @@ export const WEB3FORMS_KEY = "e139a759-239b-4e24-a36e-ca4f96285e4f";
 export const BUSINESS = {
   name:        "Daniel Saldivar Landscaping",
   tagline:     "Transforming San Antonio Yards Into Living Works of Art",
-  phone:       "(210) 555-0180",           // ← Replace with real number
-  phoneHref:   "tel:+12105550180",         // ← Replace with real number
+  phone:       "(210) 859-4336",
+  phoneHref:   "tel:+12108594336",
   email:       "saldivardanny@gmail.com",
   address:     "San Antonio, Texas",
   serviceArea: "Serving Greater San Antonio & surrounding areas",
