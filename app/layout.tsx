@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "landscape design San Antonio",
     "irrigation installation San Antonio",
     "yard maintenance San Antonio",
-    "Daniel Saldiver Landscaping",
+    "Daniel Saldivar Landscaping",
   ],
   openGraph: {
     title: `${BUSINESS.name} | Professional Landscaping San Antonio`,
